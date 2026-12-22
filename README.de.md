@@ -4,10 +4,10 @@
 
 # OniScholar
 
-**Referenzverwaltung für das KI-Zeitalter**
+**Literaturverwaltung, neu gedacht für KI-Agenten**
 
 Sammeln, lesen, zitieren, schreiben und setzen, alles in einer App.<br>
-KI-Agenten wie Codex und Claude Code verwalten deine Bibliothek direkt.
+KI-Agenten wie Codex und Claude Code verwalten Ihre Bibliothek direkt.
 
 <a href="https://onischolar.com/desktop"><img src="https://img.shields.io/badge/dynamic/yaml?url=https%3A%2F%2Fdl.onischolar.com%2Fdesktop%2Flatest-mac.yml&query=%24.version&prefix=v&label=version&style=flat-square&color=2F4BF5" alt="Aktuelle Version"></a>
 <a href="https://onischolar.com/desktop"><img src="https://img.shields.io/badge/macOS-13%2B-0E1220?style=flat-square&logo=apple&logoColor=white" alt="macOS 13+"></a>
@@ -16,7 +16,7 @@ KI-Agenten wie Codex und Claude Code verwalten deine Bibliothek direkt.
 
 [**Download**](https://onischolar.com/desktop) · [Migrationsleitfaden](https://onischolar.com/desktop/migrate) · [Hilfe](https://onischolar.com/desktop/help) · [Diskussionen](https://github.com/onischolar/onischolar/discussions)
 
-[English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch** · [Português](README.pt-BR.md)
+[English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch** · [Português](README.pt-BR.md) · [Italiano](README.it.md) · [Русский](README.ru.md) · [Türkçe](README.tr.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md)
 
 <br>
 
@@ -33,15 +33,15 @@ KI-Agenten wie Codex und Claude Code verwalten deine Bibliothek direkt.
 <td width="33%" valign="top">
 
 <img src="assets/icons/agents.svg" width="40" alt=""><br>
-**Für KI-Agenten gebaut**<br>
-Deine Bibliothek ist ein Ordner, den Agenten durchsuchen, lesen, bearbeiten und setzen können.
+**Für KI-Agenten entwickelt**<br>
+Ihre Bibliothek ist ein Ordner, den Agenten durchsuchen, lesen, bearbeiten und setzen können.
 
 </td>
 <td width="33%" valign="top">
 
 <img src="assets/icons/migrate.svg" width="40" alt=""><br>
-**Umzug aus Zotero**<br>
-Einträge, Notizen, Markierungen und PDFs kommen mit. Auch EndNote, Mendeley und NoteExpress werden unterstützt.
+**Umzug von Zotero**<br>
+Einträge, Notizen, Markierungen und PDFs kommen mit. Auch von EndNote, Mendeley und NoteExpress.
 
 </td>
 <td width="33%" valign="top">
@@ -56,8 +56,8 @@ Titel, Autoren und Zeitschrift werden automatisch ausgefüllt, frei zugängliche
 <td valign="top">
 
 <img src="assets/icons/write.svg" width="40" alt=""><br>
-**Schreiben, wo du liest**<br>
-Der Satz entsteht beim Schreiben. Tippe <code>[@</code>, um zu zitieren, ganz ohne LaTeX-Installation.
+**Schreiben, wo Sie lesen**<br>
+Der Satz entsteht beim Schreiben, <code>[@</code> fügt Zitate ein, ganz ohne LaTeX-Installation.
 
 </td>
 <td valign="top">
@@ -79,7 +79,7 @@ CAS, JCR, Impact-Faktor, CCF und CSSCI in einer eigenen Spalte, auch offline.
 
 <br>
 
-## Für KI-Agenten gebaut
+## Für KI-Agenten entwickelt
 
 OniScholar ist für eine Bibliothek gemacht, die Menschen und Agenten gemeinsam nutzen. Codex, Claude Code, WorkBuddy, Doubao, DeepSeek Harness und andere Agenten können Literatur suchen, Volltexte lesen, Notizen schreiben, Sammlungen ordnen, Zitate in ein Manuskript einfügen und es als PDF setzen.
 
@@ -88,62 +88,62 @@ OniScholar ist für eine Bibliothek gemacht, die Menschen und Agenten gemeinsam 
 - **Die Bibliothek ist ein Ordner**: eine Markdown-Datei pro Literaturangabe, mit Metadaten oben sowie Notizen und Markierungen darunter. Eine `AGENTS.md` im Stammordner erklärt Agenten die Formate. Schreibt ein Agent ein Zitat mit Seitenzahl in eine Notiz, wird die Stelle im PDF markiert.
 - **Die `oni`-Kommandozeile**: importieren, Volltexte seitenweise lesen, suchen, Literaturverzeichnisse erstellen sowie Manuskripte prüfen und als PDF setzen, mit strukturierter JSON-Ausgabe. Sie verbindet sich nur mit der App auf demselben Computer.
 - **Der onischolar Skill**: beschreibt den Arbeitsablauf und die Belegregeln. Jede Aussage nennt ihre Quelle, bei vorhandenem Volltext bis auf die PDF-Seite genau, und jedes Literaturverzeichnis stammt aus der Bibliothek.
-- **Jede Änderung lässt sich rückgängig machen**: jede Bearbeitung eines Eintrags oder Manuskripts wird versioniert, gelöschte Einträge landen im Papierkorb.
+- **Jede Änderung lässt sich rückgängig machen**: Jede Bearbeitung eines Eintrags oder Manuskripts wird versioniert, gelöschte Einträge landen im Papierkorb.
 
-Schick deinem Agenten diese Zeile, dann installiert er den Skill selbst:
+Senden Sie Ihrem Agenten diese Zeile, und er installiert den Skill selbst:
 
 ```text
-Installiere den onischolar Skill über https://onischolar.com/skills/onischolar/install.md
+Install the onischolar Skill from https://onischolar.com/skills/onischolar/install.md
 ```
 
-Danach kannst du zum Beispiel fragen:
+Fragen Sie dann zum Beispiel:
 
-> Suche in meiner Bibliothek die Arbeiten zu Transformern, lies sie vollständig und schreibe die Kernmethode jeder Arbeit in ihre Notizen.
+> Suche in meiner Bibliothek die Arbeiten zu Transformern, lies sie vollständig und halte die Kernmethode jeder Arbeit in ihren Notizen fest.
 
 <br>
 
-## Umzug aus Zotero, EndNote, Mendeley oder NoteExpress
+## Umzug von Zotero, EndNote, Mendeley oder NoteExpress
 
-OniScholar bietet alles, was die kostenlose Version von Zotero bietet, und der Wechsel dauert nur wenige Minuten.
+OniScholar kann alles, was die kostenlose Version von Zotero kann, und der Wechsel dauert nur wenige Minuten.
 
 <img src="assets/migrate.png" alt="Umstieg von vier Literaturverwaltungen zu OniScholar" width="100%">
 
-- **Deine gesamte Zotero-Bibliothek in einem Schritt**: wähle **Add → Migrate from Zotero**. Dann kommen Einträge, Sammlungen, Schlagwörter, Notizen, PDF-Markierungen und -Anmerkungen sowie PDF-Anhänge mit. Zotero kann geöffnet bleiben, seine Daten bleiben unverändert. Führst du den Import später erneut aus, werden nur neue Einträge hinzugefügt.
-- **Word-Dokumente, die du mit Zotero begonnen hast**: wähle auf dem OniScholar-Reiter **Import Zotero**. OniScholar übernimmt dann die Zitate und das Literaturverzeichnis.
-- **EndNote, Mendeley und NoteExpress**: exportiere RIS oder BibTeX und importiere die Datei. Dubletten werden dabei übersprungen. Importiere anschließend den Ordner mit deinen PDFs.
+- **Die gesamte Zotero-Bibliothek in einem Schritt**: Wählen Sie **Add → Migrate from Zotero**, und Einträge, Sammlungen, Schlagwörter, Notizen, PDF-Markierungen und -Anmerkungen sowie PDF-Anhänge kommen mit. Zotero kann geöffnet bleiben, seine Daten bleiben unverändert. Bei einem späteren erneuten Import kommen nur neue Einträge hinzu.
+- **Mit Zotero begonnene Word-Dokumente**: Wählen Sie auf der Registerkarte OniScholar **Import Zotero**, und OniScholar übernimmt die Zitate und das Literaturverzeichnis.
+- **EndNote, Mendeley und NoteExpress**: Exportieren Sie RIS oder BibTeX und importieren Sie die Datei; Dubletten werden übersprungen. Importieren Sie anschließend den Ordner mit Ihren PDFs.
 
-Schritt-für-Schritt-Anleitungen für jede App findest du im [Migrationsleitfaden](https://onischolar.com/desktop/migrate).
+Schritt-für-Schritt-Anleitungen für jede App finden Sie im [Migrationsleitfaden](https://onischolar.com/desktop/migrate).
 
 <br>
 
 ## Ein PDF ablegen, eine Literaturangabe erhalten
 
-- **Der Eintrag füllt sich selbst aus**: OniScholar liest DOI, arXiv-ID, ISBN oder PMID im PDF und ergänzt Titel, Autoren und Zeitschrift. PDFs ohne Kennung werden bei angemeldeter Nutzung in der Cloud erkannt. Deine Originaldatei bleibt unverändert.
+- **Der Eintrag füllt sich selbst aus**: OniScholar liest DOI, arXiv-ID, ISBN oder PMID im PDF und ergänzt Titel, Autoren und Zeitschrift. Wenn Sie angemeldet sind, werden PDFs ohne Kennung in der Cloud erkannt. Ihre Originaldatei bleibt unverändert.
 - **Ganze Ordner auf einmal importieren** oder Einträge per DOI, arXiv-ID, ISBN, PMID oder ADS-Bibcode hinzufügen. Außerdem lassen sich BibTeX, RIS und Zotero RDF importieren.
-- **Frei zugängliche PDFs werden angehängt**. Mit einem Klick findest du den Volltext für Einträge, denen er fehlt.
-- **Speichern aus Chrome und Safari** mit einem Klick, während du liest.
+- **Frei zugängliche PDFs werden angehängt**, und ein Klick findet den Volltext für Einträge, denen er fehlt.
+- **Aus Chrome und Safari speichern**, mit einem Klick beim Lesen.
 - **Sammlungen, Schlagwörter und Zusammenführen von Dubletten**, jedes Feld ist bearbeitbar.
 
 <br>
 
 ## Bibliothek und Schreiben in einer App
 
-Kein Wechseln mehr zwischen Literaturverwaltung, Word und Overleaf. Schreibe in Markdown und sieh die gesetzte PDF-Vorschau daneben, während du tippst. Die Vorschau ist die Datei, die du exportierst.
+Kein Wechseln mehr zwischen Literaturverwaltung, Word und Overleaf. Schreiben Sie in Markdown und sehen Sie beim Tippen daneben das gesetzte PDF. Die Vorschau ist die Datei, die Sie exportieren.
 
 <img src="assets/writer.png" alt="Die Schreibansicht mit der gesetzten PDF-Vorschau" width="100%">
 
-- **Tippe `[@`, um zu zitieren**: **Related to this paragraph** schlägt die Markierungen aus deinen PDFs vor, bereit zum Einfügen mit Seitenzahlen
+- **Mit `[@` zitieren**: **Related to this paragraph** schlägt die Markierungen aus Ihren PDFs vor, bereit zum Einfügen mit Seitenzahlen
 - **Gleichungen, Tabellen, Fußnoten und Abbildungen** sowie Theoreme, Algorithmen und Teilabbildungen: Gleichungen in LaTeX-Notation, automatische Nummerierung und ein generiertes Inhaltsverzeichnis
-- **Eine Vorschau, die immer aktuell ist**: Sie aktualisiert sich, sobald du kurz innehältst; ein Klick auf eine Zitierung oder Abbildung springt dorthin, und ein Doppelklick auf einen Absatz führt zurück zur passenden Zeile im Editor
-- **Vorlagen mit einem Klick wechseln**: eine chinesische Abschlussarbeit, IEEE Transactions, ein NeurIPS-Paper mit Blind-Review, ein allgemeiner Artikel, APA 7 und MLA 9 sind integriert. Quelldateien und eine Anleitung zum Erstellen eigener Vorlagen findest du unter [onischolar/templates](https://github.com/onischolar/templates).
-- **Zitatprüfung und Satzdiagnose**: fehlende Literaturangaben und unbekannte Zitate werden einzeln aufgelistet, jeweils nur einen Klick von ihrer Zeile entfernt
-- **Ein Manuskript ist eine einfache `.md`-Datei**, die du in jedem Editor öffnen oder in Git aufbewahren kannst
+- **Eine Vorschau, die Schritt hält**: Sie aktualisiert sich, sobald Sie kurz innehalten; ein Klick auf ein Zitat oder eine Abbildung springt dorthin, und ein Doppelklick auf einen Absatz führt zurück zur passenden Zeile im Editor
+- **Vorlagen mit einem Klick wechseln**: eine chinesische Abschlussarbeit, IEEE Transactions, ein NeurIPS-Paper mit Blind-Review, ein allgemeiner Artikel, APA 7 und MLA 9 sind integriert. Quelldateien und eine Anleitung zum Erstellen eigener Vorlagen finden Sie unter [onischolar/templates](https://github.com/onischolar/templates).
+- **Zitatprüfung und Satzdiagnose**: Fehlende Literaturangaben und unbekannte Zitate werden einzeln aufgelistet, jeweils nur einen Klick von ihrer Zeile entfernt
+- **Ein Manuskript ist eine einfache `.md`-Datei**, die sich in jedem Editor öffnen oder in Git aufbewahren lässt
 
 <br>
 
 ## Chinesische Literatur, sofort einsatzbereit
 
-- **Speichern aus CNKI**: die Browser-Erweiterung arbeitet mit CNKI und speichert einzelne Arbeiten oder eine Auswahl von Suchergebnissen mit vollständigen chinesischen Titeln, Autoren, Abstracts und Schlagwörtern
+- **Speichern aus CNKI**: Die Browser-Erweiterung unterstützt CNKI und speichert einzelne Arbeiten oder eine Auswahl von Suchergebnissen mit vollständigen chinesischen Titeln, Autoren, Abstracts und Schlüsselwörtern
 - **GB/T 7714—2025**: je drei Stile für die Ausgaben 2025 und 2015 sind integriert und funktionieren offline. Neue Manuskripte verwenden standardmäßig den nummerierten Stil von 2025.
 - **287 Stile für chinesische Zeitschriften und Abschlussarbeiten**, dazu eine Vorlage für chinesische Abschlussarbeiten
 
@@ -151,11 +151,11 @@ Kein Wechseln mehr zwischen Literaturverwaltung, Word und Overleaf. Schreibe in 
 
 ## Zeitschriftenrankings und Impact-Faktoren
 
-Sieh das Ranking jeder Zeitschrift direkt in deiner Literaturliste, statt es Artikel für Artikel nachzuschlagen.
+Sehen Sie das Ranking jeder Zeitschrift direkt in Ihrer Literaturliste, statt es Artikel für Artikel nachzuschlagen.
 
 <img src="assets/rankings.png" alt="Zeitschriftenrankings in der Literaturliste" width="100%">
 
-Unterstützt werden CAS-Quartile und Top-Journale, JCR-Quartile, Impact-Faktor, CCF, PKU Core, CSSCI und CSCD. Rankings erhalten eine eigene Spalte und einen eigenen Filter. Die Daten werden auf deinem Computer gespeichert, sodass alles auch offline funktioniert.
+Unterstützt werden CAS-Quartile und Top-Journale, JCR-Quartile, Impact-Faktor, CCF, PKU Core, CSSCI und CSCD. Rankings erhalten eine eigene Spalte und einen eigenen Filter. Die Daten werden auf Ihrem Computer gespeichert, sodass alles auch offline funktioniert.
 
 <br>
 
@@ -164,26 +164,26 @@ Unterstützt werden CAS-Quartile und Top-Journale, JCR-Quartile, Impact-Faktor, 
 <img src="assets/reader.png" alt="Der Reader mit Markierungen und Notizen" width="100%">
 
 - **Markierungen und Notizen bleiben mit ihrer Seite verknüpft** und werden in den Notizen jedes Eintrags gesammelt
-- **Stelle jedem PDF eine Frage**. Antworten verweisen auf ihre Seiten.
-- **Übersetze** eine Auswahl, einen Satz oder einen Absatz
-- **Eigene API verwenden**: Dienste im OpenAI- und Claude-Format sowie Coding-Pläne
+- **Stellen Sie jedem PDF Fragen**; die Antworten nennen die Seiten
+- **Übersetzen Sie** eine Auswahl, einen Satz oder einen Absatz
+- **Eigene API verwenden**: Dienste im OpenAI- und Claude-Format sowie Coding-Tarife
 
 <br>
 
 ## Zitieren in Word und WPS
 
-Ist Word oder WPS Writer installiert, fügt OniScholar beim Start automatisch seinen Reiter hinzu. Du musst nichts einrichten.
+Ist Word oder WPS Writer installiert, fügt OniScholar beim Start automatisch seine Registerkarte hinzu. Ganz ohne Einrichtung.
 
 - **Über 10.000 Zitierstile**, dazu jeder CSL-Stil, jederzeit umschaltbar
 - **Mit einem Klick aktualisieren**, um alle Zitate und das Literaturverzeichnis zu erneuern
-- **Hinweise auf Zurückziehungen**: Literaturangaben, die als zurückgezogen oder mit einem Expression-of-Concern-Vermerk gekennzeichnet sind, werden vor einer Aktualisierung aufgelistet
-- **Keep Text**: teile dein Dokument mit Personen, die OniScholar nicht nutzen, indem du die Zitate in Klartext umwandelst
+- **Retraktionshinweise**: Literaturangaben, die als zurückgezogen gekennzeichnet sind oder eine Expression of Concern tragen, werden vor einer Aktualisierung aufgelistet
+- **Keep Text**: Geben Sie Dokumente an Personen ohne OniScholar weiter, indem Sie die Zitate in reinen Text umwandeln
 
 <br>
 
 ## Synchronisierung und Sicherungen
 
-- Literaturangaben, Sammlungen, Schlagwörter, Notizen und Anmerkungen werden zwischen deinen Computern synchronisiert
+- Literaturangaben, Sammlungen, Schlagwörter, Notizen und Anmerkungen werden zwischen Ihren Computern synchronisiert
 - Tägliche Sicherungen: die letzten 7 täglichen und 4 wöchentlichen Kopien bleiben erhalten
 - Updates werden im Hintergrund automatisch installiert
 
@@ -207,7 +207,7 @@ Die neueste Version gibt es auf [onischolar.com](https://onischolar.com/desktop)
 - [**templates**](https://github.com/onischolar/templates): Vorlagen für Abschlussarbeiten, Zeitschriften und Studienarbeiten
 - [**skills**](https://github.com/onischolar/skills): Skills und Workflows für KI-Agenten
 
-Community-Vorlagen und -Skills sind in [`community-templates.json`](community-templates.json) und [`community-skills.json`](community-skills.json) aufgeführt. Im [Leitfaden für Beiträge](CONTRIBUTING.md) erfährst du, wie du eigene ergänzt. Für Konten, Tarife und Rechnungen wende dich bitte an [support@onischolar.com](mailto:support@onischolar.com).
+Community-Vorlagen und -Skills sind in [`community-templates.json`](community-templates.json) und [`community-skills.json`](community-skills.json) aufgeführt. Im [Leitfaden für Beiträge](CONTRIBUTING.md) erfahren Sie, wie Sie eigene ergänzen. Für Konten, Tarife und Rechnungen wenden Sie sich bitte an [support@onischolar.com](mailto:support@onischolar.com).
 
 <br>
 

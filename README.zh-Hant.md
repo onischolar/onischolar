@@ -4,7 +4,7 @@
 
 # OniScholar
 
-**AI 時代的文獻管理**
+**為 AI 智能體打造的文獻管理**
 
 收集、閱讀、引用、寫作與排版，一個軟體完成。<br>
 Codex、Claude Code 等 AI 智能體可以直接管理你的文獻庫。
@@ -16,7 +16,7 @@ Codex、Claude Code 等 AI 智能體可以直接管理你的文獻庫。
 
 [**下載**](https://onischolar.com/zh-hant/desktop) · [遷移指南](https://onischolar.com/zh-hant/desktop/migrate) · [使用說明](https://onischolar.com/zh-hant/desktop/help) · [交流討論](https://github.com/onischolar/onischolar/discussions)
 
-[English](README.md) · [简体中文](README.zh-CN.md) · **繁體中文** · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português](README.pt-BR.md)
+[English](README.md) · [简体中文](README.zh-CN.md) · **繁體中文** · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português](README.pt-BR.md) · [Italiano](README.it.md) · [Русский](README.ru.md) · [Türkçe](README.tr.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md)
 
 <br>
 

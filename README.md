@@ -4,7 +4,7 @@
 
 # OniScholar
 
-**Reference management for the AI era**
+**Reference management, rebuilt for AI agents**
 
 Collect, read, cite, write and typeset in one app.<br>
 AI agents such as Codex and Claude Code manage your library directly.
@@ -16,7 +16,7 @@ AI agents such as Codex and Claude Code manage your library directly.
 
 [**Download**](https://onischolar.com/desktop) · [Migration guide](https://onischolar.com/desktop/migrate) · [Help](https://onischolar.com/desktop/help) · [Discussions](https://github.com/onischolar/onischolar/discussions)
 
-**English** · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português](README.pt-BR.md)
+**English** · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português](README.pt-BR.md) · [Italiano](README.it.md) · [Русский](README.ru.md) · [Türkçe](README.tr.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md)
 
 <br>
 
